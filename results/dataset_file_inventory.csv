@@ -1,0 +1,14 @@
+"File","Extension","Size_Bytes","Size_MB"
+"analysis_dataset_dwell.csv","csv",63809,0.0609
+"emission_factors.py","py",7158,0.0068
+"emissions_carb_calibrated_LA.csv","csv",102463,0.0977
+"la_monthly_teu.csv","csv",2163,0.0021
+"monthly_dwell_2009_2014.csv","csv",52612,0.0502
+"monthly_dwell_2015_2025.csv","csv",99484,0.0949
+"monthly_mode_time_2009_2014.csv","csv",9566212,9.1231
+"monthly_mode_time_2015_2025.csv","csv",16041915,15.2988
+"noaa_anchorages.geojson","geojson",259552,0.2475
+"port_mode_zones.geojson","geojson",712599,0.6796
+"port_pings.zip","zip",1897793066,1809.8765
+"port_pings_fgdb.zip","zip",945188454,901.402
+"README.md","md",5062,0.0048

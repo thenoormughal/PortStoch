@@ -1,0 +1,8 @@
+"File","Rows","Columns","Missing_Values","Duplicate_Rows","Numeric_Columns"
+"analysis_dataset_dwell.csv",297,16,390,0,15
+"emissions_carb_calibrated_LA.csv",204,15,0,0,8
+"la_monthly_teu.csv",117,2,0,0,1
+"monthly_dwell_2009_2014.csv",356,11,0,0,8
+"monthly_dwell_2015_2025.csv",660,13,0,0,10
+"monthly_mode_time_2009_2014.csv",105382,9,0,0,7
+"monthly_mode_time_2015_2025.csv",167899,9,0,0,7
