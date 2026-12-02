@@ -1,0 +1,11 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+.httr-oauth
+data/raw/*
+!data/raw/.gitkeep
+*.zip
+*.rar
+*.tar.gz
