@@ -1,0 +1,233 @@
+{
+  "created": "2026-08-06T12:52:35.544170+00:00",
+  "modified": "2026-08-06T12:52:36.092159+00:00",
+  "id": 21820262,
+  "conceptrecid": "21203604",
+  "doi": "10.5281/zenodo.21820262",
+  "conceptdoi": "10.5281/zenodo.21203604",
+  "doi_url": "https://doi.org/10.5281/zenodo.21820262",
+  "metadata": {
+    "title": "A 17-year vessel-level dataset of port congestion, operational mode, and idling emissions at five major US ports (2009-2025)",
+    "doi": "10.5281/zenodo.21820262",
+    "publication_date": "2026-08-06",
+    "description": "<p><strong>Version 2.0.0 is complete in itself &mdash; every file from v1.0.0 is present, unchanged or superseded. You do not need to download v1 as well.<\/strong><\/p><p><strong>What changed.<\/strong> (1) <em>Census coverage completed to 204/204 port-months.<\/em> Four months (2020-07, 2020-08, 2023-03, 2023-04) were absent from v1 because of a source-retrieval failure; the 123 NOAA source days were re-acquired and re-processed through the identical pipeline, geometry and mode schema. 17-year LA/LB anchorage totals rise about 2% (CO2 2.82 -&gt; 2.88 Mt; NOx 56,400 -&gt; 57,564 t; PM2.5 1,505 -&gt; 1,535 t; congested ship-days 76,966 -&gt; 78,618). All 2021 values are unchanged, so the headline 3.3x activity ratio and social-cost figures are unaffected. (2) <em>GSCPI month alignment corrected.<\/em> In v1 the gscpi column of analysis_dataset_dwell.csv was labelled one month late (the NY Fed workbook is month-end dated and had been normalised with an offset that rolls forward), so the panel satisfied gscpi[t] = GSCPI_true[t-1] for all 297 months. Correcting this strengthens the published relationship (dwell-GSCPI r 0.45 -&gt; 0.51). Users who ran analyses on the v1 panel should re-run them against this file. No other column changed.<\/p><p><strong>Superseded files:<\/strong> port_pings.zip (128 -&gt; 132 partitions), monthly_mode_time_2015_2025.csv, analysis_dataset_dwell.csv, emissions_carb_calibrated_LA.csv, README.md. The other eight files are byte-identical to v1.0.0.<\/p>\nDaily-census, vessel-level record of cargo/tanker dwell time at five US port complexes (Los Angeles/Long Beach, New York/New Jersey, Houston, Savannah, Seattle), 2009-2025, from terrestrial AIS (209.5M in-port position reports). Three products: (i) monthly per-port dwell metrics (1,016 port-months); (ii) per-vessel operational-mode hours - anchor/berth/manoeuvre/transit via NOAA charted anchorage areas (268,103 vessel-months); (iii) a CARB-calibrated idling-emissions layer (CO2/NOx/PM2.5) for LA/Long Beach. Internally validated against a verified 2022 benchmark; externally corroborated vs the NY Fed GSCPI and CARB; era-seam and emission cross-checks documented. Companion papers: Communications Earth &amp; Environment (analysis) and Scientific Data (descriptor). Report emissions as relative change; absolute CO2 intensity is method-dependent (band 24-69 t/ship-day).",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Ashuraliyev, Abduxoliq",
+        "affiliation": "Independent Researcher, Tashkent, Uzbekistan",
+        "orcid": "0009-0003-5482-5526"
+      }
+    ],
+    "keywords": ["AIS", "port congestion", "ocean-going vessels", "ship emissions", "supply chain", "CPI", "dwell time", "Los Angeles", "Long Beach", "maritime economics", "decarbonisation"],
+    "related_identifiers": [
+      {
+        "identifier": "https://marinecadastre.gov/ais/",
+        "relation": "isDerivedFrom",
+        "resource_type": "dataset",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/ProgrmerJack/global_supply_chain_inflation_analysis",
+        "relation": "isSupplementTo",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "version": "2.0.0",
+    "language": "eng",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "21203604"
+          }
+        }
+      ]
+    }
+  },
+  "title": "A 17-year vessel-level dataset of port congestion, operational mode, and idling emissions at five major US ports (2009-2025)",
+  "links": {
+    "self": "https://zenodo.org/api/records/21820262",
+    "self_html": "https://zenodo.org/records/21820262",
+    "preview_html": "https://zenodo.org/records/21820262?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.21820262",
+    "self_doi": "https://doi.org/10.5281/zenodo.21820262",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.21820262",
+    "reserve_doi": "https://zenodo.org/api/records/21820262/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/21203604",
+    "parent_html": "https://zenodo.org/records/21203604",
+    "parent_doi": "https://doi.org/10.5281/zenodo.21203604",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.21203604",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:21820262/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:21820262/sequence/default",
+    "files": "https://zenodo.org/api/records/21820262/files",
+    "media_files": "https://zenodo.org/api/records/21820262/media-files",
+    "latest": "https://zenodo.org/api/records/21820262/versions/latest",
+    "latest_html": "https://zenodo.org/records/21820262/latest",
+    "versions": "https://zenodo.org/api/records/21820262/versions",
+    "draft": "https://zenodo.org/api/records/21820262/draft",
+    "access_links": "https://zenodo.org/api/records/21820262/access/links",
+    "access_grants": "https://zenodo.org/api/records/21820262/access/grants",
+    "access_users": "https://zenodo.org/api/records/21820262/access/users",
+    "access_request": "https://zenodo.org/api/records/21820262/access/request",
+    "access": "https://zenodo.org/api/records/21820262/access",
+    "communities": "https://zenodo.org/api/records/21820262/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/21820262/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/21820262/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/21820262/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/21820262/quota-increase",
+    "requests": "https://zenodo.org/api/records/21820262/requests"
+  },
+  "updated": "2026-08-06T12:52:36.092159+00:00",
+  "recid": "21820262",
+  "revision": 4,
+  "files": [
+    {
+      "id": "95f0bac2-8574-4297-808c-a2b5a248a60f",
+      "key": "analysis_dataset_dwell.csv",
+      "size": 63809,
+      "checksum": "md5:ff45356fa3f9aadad70a1ec75e3f7e67",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/analysis_dataset_dwell.csv/content"
+      }
+    },
+    {
+      "id": "df8c146f-b3da-476c-a44b-c66201c83e5c",
+      "key": "la_monthly_teu.csv",
+      "size": 2163,
+      "checksum": "md5:ddc29a0fbea64cfb6fdcfd17e91ee5b7",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/la_monthly_teu.csv/content"
+      }
+    },
+    {
+      "id": "d34e4888-445b-4a50-bd41-9e2223b23a1b",
+      "key": "monthly_mode_time_2009_2014.csv",
+      "size": 9566212,
+      "checksum": "md5:2a76f52a1115a1c44fbe4320b7d3e155",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/monthly_mode_time_2009_2014.csv/content"
+      }
+    },
+    {
+      "id": "193219e7-14a8-4260-a3cd-09c4ea516bb9",
+      "key": "monthly_dwell_2015_2025.csv",
+      "size": 99484,
+      "checksum": "md5:6b047f59efe73c69ced561393deee01b",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/monthly_dwell_2015_2025.csv/content"
+      }
+    },
+    {
+      "id": "908f898b-0809-4068-acf1-0959cdc74439",
+      "key": "emission_factors.py",
+      "size": 7158,
+      "checksum": "md5:5e4152e9c7460a139dd4314343dc0161",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/emission_factors.py/content"
+      }
+    },
+    {
+      "id": "96795ce7-78a9-4c57-9248-96e3df76419c",
+      "key": "emissions_carb_calibrated_LA.csv",
+      "size": 102463,
+      "checksum": "md5:951ec4ab10567824f8b3e12df6363244",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/emissions_carb_calibrated_LA.csv/content"
+      }
+    },
+    {
+      "id": "ffbc25aa-829c-4e88-944d-772887fbdca1",
+      "key": "noaa_anchorages.geojson",
+      "size": 259552,
+      "checksum": "md5:fe780880324decebc02e46ff8f28df3e",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/noaa_anchorages.geojson/content"
+      }
+    },
+    {
+      "id": "e6ee0be3-73e8-4585-8da5-e100a1549327",
+      "key": "monthly_mode_time_2015_2025.csv",
+      "size": 16041915,
+      "checksum": "md5:81beece68a6ff2778be84ede80cfb229",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/monthly_mode_time_2015_2025.csv/content"
+      }
+    },
+    {
+      "id": "dae5315c-81e8-4e57-aa0e-dc93021f16f0",
+      "key": "monthly_dwell_2009_2014.csv",
+      "size": 52612,
+      "checksum": "md5:4e8e03d28fb49c9df9a6fa6d6d47fbe8",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/monthly_dwell_2009_2014.csv/content"
+      }
+    },
+    {
+      "id": "0fcf19a8-f400-4d66-adf5-d967e8949f8f",
+      "key": "port_mode_zones.geojson",
+      "size": 712599,
+      "checksum": "md5:91c4925183f9db73bc82367fd54cf1e3",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/port_mode_zones.geojson/content"
+      }
+    },
+    {
+      "id": "125d9499-8f4c-4212-a41e-ee28f7d5ca8c",
+      "key": "port_pings_fgdb.zip",
+      "size": 945188454,
+      "checksum": "md5:9f6d6f02e11d26c84c5334dc8c0176cb",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/port_pings_fgdb.zip/content"
+      }
+    },
+    {
+      "id": "4d3692ad-63ad-41f2-aeb8-e43089e3c1d7",
+      "key": "port_pings.zip",
+      "size": 1897793066,
+      "checksum": "md5:00da6d4ea416bc08d79cfe19d0bfd64f",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/port_pings.zip/content"
+      }
+    },
+    {
+      "id": "b25947ba-8465-4d0e-a39d-bdb15d62ba22",
+      "key": "README.md",
+      "size": 5062,
+      "checksum": "md5:ab28f56c819cfadea86277bc1f9b571e",
+      "links": {
+        "self": "https://zenodo.org/api/records/21820262/files/README.md/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1391974"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 1612,
+    "unique_downloads": 1083,
+    "views": 649,
+    "unique_views": 588,
+    "version_downloads": 899,
+    "version_unique_downloads": 431,
+    "version_unique_views": 239,
+    "version_views": 267
+  },
+  "state": "done",
+  "submitted": true
+}
