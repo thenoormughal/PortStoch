@@ -1,0 +1,10 @@
+Metric,Value
+Original vessel mode rows,273281
+Exact duplicate rows removed,0
+Invalid MMSI rows quarantined,211
+Conflicting groups quarantined,167
+Conflicting rows quarantined,334
+Final clean vessel mode rows,272736
+Integrated monthly rows,1016
+Integrated monthly columns,37
+Affected port-months,150
