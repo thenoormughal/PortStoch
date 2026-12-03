@@ -1,0 +1,7 @@
+port,Target,Stable,WaitingTargetMet,UtilizationTargetMet,MinimumCapacityConfirmed,AllTestsPassed
+LA_Long_Beach,Standard,TRUE,TRUE,TRUE,TRUE,TRUE
+LA_Long_Beach,Preferred,TRUE,TRUE,TRUE,TRUE,TRUE
+LA_Long_Beach,High Performance,TRUE,TRUE,TRUE,TRUE,TRUE
+Seattle,Standard,TRUE,TRUE,TRUE,TRUE,TRUE
+Seattle,Preferred,TRUE,TRUE,TRUE,TRUE,TRUE
+Seattle,High Performance,TRUE,TRUE,TRUE,TRUE,TRUE

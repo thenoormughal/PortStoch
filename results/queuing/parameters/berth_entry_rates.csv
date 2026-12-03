@@ -1,0 +1,6 @@
+port,ObservedBerthEntries,UniqueVessels,ObservationDays,EntryRatePerDay,RateType
+Houston,0,0,31,0,Observed berth-entry proxy
+LA_Long_Beach,789,205,31,25.4516129032258,Observed berth-entry proxy
+NY_NJ,110,12,31,3.54838709677419,Observed berth-entry proxy
+Savannah,204,9,31,6.58064516129032,Observed berth-entry proxy
+Seattle,146,34,31,4.70967741935484,Observed berth-entry proxy

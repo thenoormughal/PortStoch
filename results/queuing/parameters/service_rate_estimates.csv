@@ -1,0 +1,6 @@
+port,ThresholdHours,OriginalEvents,RetainedEvents,RetentionPercentage,MeanServiceHours,MedianServiceHours,SDServiceHours,ServiceCV,ServiceRatePerDay,ServiceDistributionNote
+Houston,1,0,0,,,,,,,Conditional on observed duration >= 1 hour
+LA_Long_Beach,1,612,382,62.4183006535948,26.0773094822571,14.1756944444445,29.6661035504085,1.1376213320854,0.920340344786316,Conditional on observed duration >= 1 hour
+NY_NJ,1,76,20,26.3157894736842,22.48525,4.27097222222223,57.0924774745082,2.53910796964713,1.06736638462992,Conditional on observed duration >= 1 hour
+Savannah,1,165,48,29.0909090909091,5.9958738425926,2.15875,16.6935417921314,2.7841716204144,4.00275266459283,Conditional on observed duration >= 1 hour
+Seattle,1,94,68,72.3404255319149,41.4724264705883,20.6102777777778,63.8200348578161,1.53885461471796,0.578697752759186,Conditional on observed duration >= 1 hour

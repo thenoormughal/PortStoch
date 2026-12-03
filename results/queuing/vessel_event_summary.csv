@@ -1,0 +1,6 @@
+port,total_episodes,unique_vessels,anchor_episodes,berth_episodes,complete_anchor_episodes,complete_berth_episodes,unknown_episodes,censored_episodes,linked_events,mean_waiting_hours,median_waiting_hours,mean_service_hours,queue_candidate
+Houston,2018,519,330,0,245,0,0,1195,0,,,,FALSE
+LA_Long_Beach,8456,361,685,839,340,612,2431,947,0,,,,FALSE
+NY_NJ,2728,299,557,128,400,76,53,1000,0,,,,FALSE
+Savannah,4360,165,0,213,0,165,1515,421,0,,,,FALSE
+Seattle,1270,142,44,176,36,94,94,391,1,61.7325,61.7325,0.0197222222222222,TRUE

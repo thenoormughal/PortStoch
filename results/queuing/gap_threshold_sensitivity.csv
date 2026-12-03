@@ -1,0 +1,16 @@
+port,threshold_minutes,total_episodes,complete_anchor_events,complete_berth_events,censored_events
+Houston,15,2525,168,0,1784
+LA_Long_Beach,15,11344,279,437,4326
+NY_NJ,15,3181,334,72,1539
+Savannah,15,5264,0,163,1485
+Seattle,15,1659,21,70,852
+Houston,30,2075,218,0,1279
+LA_Long_Beach,30,8773,312,545,1437
+NY_NJ,30,2765,384,73,1062
+Savannah,30,4497,0,163,604
+Seattle,30,1352,28,80,509
+Houston,60,2018,245,0,1195
+LA_Long_Beach,60,8456,340,612,947
+NY_NJ,60,2728,400,76,1000
+Savannah,60,4360,0,165,421
+Seattle,60,1270,36,94,391
