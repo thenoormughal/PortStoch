@@ -1,0 +1,11 @@
+Parameter,Value
+Target,Monthly MeanDwellDays
+Training period,2009-2019
+Validation period,2020-2022
+Testing period,2023-2025
+Test protocol,Rolling one-step ahead
+Kernel selection,Validation RMSE
+Forecast period,January-December 2026
+Periodic kernel period,12 months
+Uncertainty,Gaussian predictive intervals
+Predictors,Time index only
