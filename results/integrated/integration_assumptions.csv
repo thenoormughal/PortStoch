@@ -1,0 +1,11 @@
+Component,Interpretation
+HMM,Historical congestion state detection
+Gaussian Process,Monthly dwell-time forecasting
+Risk thresholds,Historical 33rd and 67th percentiles through 2022
+High alert,High dwell exceedance probability >= 0.70
+Watch alert,High dwell exceedance probability >= 0.40 and < 0.70
+Queue capacity,Hypothetical effective server scenarios
+Queue coverage,LA Long Beach and Seattle only
+Integration,Rule-based decision support
+Model comparison,"Retrospective test comparison, not prospective selection"
+Forecast period,2026 forecasts based on observations through 2025
