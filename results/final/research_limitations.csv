@@ -1,0 +1,13 @@
+Component,Limitation
+Dataset,Missing months and historical AIS quality differences
+Dataset,Operational mode inconsistencies across ports
+HMM,Three-state framework not optimal by BIC for every port
+Gaussian Process,Time-only predictors and no external covariates
+Gaussian Process,Persistence outperforms GP in Seattle
+Queuing Theory,Observed berth-entry rate is an arrival-rate proxy
+Queuing Theory,Queue optimization restricted to two selected ports
+Simulation,Poisson arrivals and exponential service assumptions
+Optimization,Effective server counts are hypothetical capacities
+Integration,Rule-based integration rather than a joint probabilistic model
+Evaluation,Retrospective model ranking is not prospective model selection
+Forecasting,2026 predictions not validated against observed 2026 outcomes
