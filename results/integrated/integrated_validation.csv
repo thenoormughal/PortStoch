@@ -1,0 +1,6 @@
+port,ForecastRows,ValidForecasts,ValidIntervals,ValidRiskProbability,RecommendationsAvailable,UniqueForecastDates,HistoricalHMMAvailable,QueueScopeValid,AllTestsPassed
+Houston,12,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+LA_Long_Beach,12,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+NY_NJ,12,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+Savannah,12,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+Seattle,12,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
