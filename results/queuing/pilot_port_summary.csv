@@ -1,0 +1,6 @@
+port,observations,unique_vessels,anchor_observations,berth_observations,transit_observations,manoeuvre_observations,unknown_observations,cleaned_observations,conflicting_observations
+Houston,124248,519,84566,0,38043,1639,0,124240,0
+LA_Long_Beach,607557,361,144680,242121,31293,11998,177465,607440,0
+NY_NJ,153789,299,84326,35697,24948,3181,5637,153739,0
+Savannah,186121,165,0,11567,21400,5516,147638,186076,0
+Seattle,263688,142,17971,116141,9142,2518,117916,263611,0
