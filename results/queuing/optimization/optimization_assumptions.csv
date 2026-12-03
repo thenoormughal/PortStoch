@@ -1,0 +1,9 @@
+Parameter,Value
+Objective,Minimum feasible integer capacity
+Standard waiting target,6 hours
+Standard utilization target,85 percent
+Capacity interpretation,Hypothetical effective servers
+Arrival rate,Observed berth-entry rate proxy
+Queue model,M/M/c Erlang-C
+Service uncertainty,"Scenario multipliers, not confidence intervals"
+Simulation support,Available Script 14 scenarios only
