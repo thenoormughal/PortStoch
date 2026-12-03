@@ -1,0 +1,6 @@
+Port,TestObservations,FinitePredictions,ValidIntervals,NonNegativeSD,NegativePredictions,Coverage95,AllTestsPassed
+Houston,36,TRUE,TRUE,TRUE,0,1,TRUE
+LA_Long_Beach,36,TRUE,TRUE,TRUE,0,1,TRUE
+NY_NJ,36,TRUE,TRUE,TRUE,0,1,TRUE
+Savannah,36,TRUE,TRUE,TRUE,0,0.972222222222222,TRUE
+Seattle,36,TRUE,TRUE,TRUE,0,0.916666666666667,TRUE
