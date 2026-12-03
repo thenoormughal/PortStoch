@@ -1,0 +1,16 @@
+port,PreviousMode,Events,CompleteEvents,MeanBerthHours
+LA_Long_Beach,transit,28,23,3.1425
+LA_Long_Beach,manoeuvre,656,516,16.7469385162602
+LA_Long_Beach,anchor,1,0,0
+LA_Long_Beach,"",50,0,45.7284666666666
+LA_Long_Beach,unknown_hoteling,104,73,3.17423878205128
+NY_NJ,manoeuvre,100,72,8.06898055555556
+NY_NJ,"",18,0,15.7997685185185
+NY_NJ,transit,10,4,0.178305555555556
+Savannah,manoeuvre,203,164,1.76206349206349
+Savannah,"",9,0,3.36398148148148
+Savannah,transit,1,1,0.05
+Seattle,transit,10,6,23.0381111111111
+Seattle,manoeuvre,134,88,30.1254270315091
+Seattle,"",30,0,34.2746851851852
+Seattle,anchor,2,0,0

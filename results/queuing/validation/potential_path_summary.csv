@@ -1,0 +1,4 @@
+port,CandidatePaths,BothComplete,WithUnknown,WithTransit,WithRepeatedAnchor,WithConflict,Within24Hours,Within72Hours,Within168Hours
+LA_Long_Beach,13,7,3,12,2,0,8,12,13
+NY_NJ,8,0,0,8,2,0,8,8,8
+Seattle,11,1,0,8,3,0,5,11,11
