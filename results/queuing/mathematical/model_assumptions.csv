@@ -1,0 +1,9 @@
+Assumption,Description
+Arrival process,Poisson assumption; observed berth-entry proxy
+Service distribution,Exponential assumption; filtered berth durations
+Server capacity,"Hypothetical equivalent servers, not physical counts"
+Queue discipline,First come first served
+Stationarity,Constant arrival and service rates
+Observation period,January 2025 pilot only
+Parameter selection,Entry and service samples use different filters
+Model interpretation,"Theoretical scenarios, not validated port forecasts"
