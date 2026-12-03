@@ -849,9 +849,7 @@ p4 <- ggplot() +
     linewidth = 1
   ) +
   geom_vline(
-    xintercept = as.numeric(
-      as.Date("2026-01-01")
-    ),
+    xintercept = as.Date("2026-01-01"),
     linetype = "dashed"
   ) +
   facet_wrap(~Port, scales = "free_y") +
