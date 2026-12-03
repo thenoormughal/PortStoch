@@ -1,0 +1,7 @@
+# User guide
+1. Clone the repository and open its root in RStudio. Use R 4.6.2 (project environment) or a compatible version. Install dependencies with script 01 and bslib.
+2. For a fresh reproduction, download and extract the source dataset using scripts 02–05. Allow several GB of disk space. Run preprocessing and modeling in the order in COMMANDS.txt. Do not run migration script 07B unless relocating existing absolute-path views; regenerate views using script 07 when appropriate.
+3. Run script 18 and inspect the test summary. Launch the dashboard with shiny::runApp("dashboard", launch.browser=TRUE).
+4. Overview: port risk and executive summary. Historical Data: filter port and year. HMM Analysis: historical states. GP Forecast: test and 2026 forecasts. Queue Analysis: simulated and theoretical waiting. Capacity Planner: adjust demand, service and effective servers. Model Evaluation: compare errors and limitations. Validation: inspect checks.
+5. For a demonstration, choose LA/Long Beach, demand and service multipliers 1, and 35 servers; compare the standard minimum of 33. Switch to Seattle and 11 servers. Increasing demand may make a scenario unstable. The calculator is not connected to live AIS.
+6. Stop the app from RStudio. If the UI fails, inspect console stack trace; the sidebar uses an explicitly named bslib sidebar with open="always". Confirm generated CSVs exist before launching.
