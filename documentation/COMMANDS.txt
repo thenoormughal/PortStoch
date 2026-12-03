@@ -1,0 +1,33 @@
+PORTSTOCH — EXECUTION COMMANDS
+RStudio Console (run from repository root):
+setwd("D:/Projects/stochastic_project")
+source("scripts/01_setup.R")
+install.packages("bslib")
+source("scripts/02_download_dataset.R")
+source("scripts/03_dataset_inspection.R")
+source("scripts/04_extract_dataset.R")
+source("scripts/05_raw_data_inspection.R")
+source("scripts/06_monthly_preprocessing.R")
+source("scripts/07_normalize_ais.R")
+source("scripts/08_exploratory_data_analysis.R")
+source("scripts/09_hidden_markov_model.R")
+source("scripts/10_queuing_data_audit.R")
+source("scripts/11_vessel_event_reconstruction.R")
+source("scripts/11B_event_quality_validation.R")
+source("scripts/12_queue_parameter_estimation.R")
+source("scripts/13_mathematical_queuing_models.R")
+source("scripts/14_discrete_event_simulation.R")
+source("scripts/15_port_capacity_optimization.R")
+source("scripts/16_gaussian_process_forecasting.R")
+source("scripts/17_integrated_framework.R")
+source("scripts/18_final_evaluation.R")
+shiny::runApp("dashboard", launch.browser = TRUE)
+
+Git Terminal (not R Console):
+git status
+git branch --show-current
+git add README.md documentation/METHODOLOGY.md documentation/MATHEMATICAL_FORMULATION.md documentation/USER_GUIDE.md documentation/DATA_DICTIONARY.md documentation/COMMANDS.txt documentation/ARCHITECTURE.md documentation/VIVA_GUIDE.md
+git commit -m "Document PortStoch methodology, results and reproducibility"
+git push origin feature/final-documentation
+
+Do not stage raw archives, database backups or migration SQL containing local absolute paths. For existing completed results, run only script 18 or the dashboard as needed.
