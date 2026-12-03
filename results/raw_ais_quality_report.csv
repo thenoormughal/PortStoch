@@ -1,0 +1,3 @@
+"source_era","total_records","invalid_mmsi","invalid_timestamp","invalid_coordinates","missing_speed","negative_speed","missing_port","missing_mode","unexpected_mode","missing_vessel_type","missing_vessel_length","missing_vessel_width","missing_vessel_draft","year_mismatch","outside_study_period"
+"CSV",138682288,474,0,0,89496,0,0,0,0,0,2554279,6371961,11606315,0,0
+"FGDB",74981167,3373220,0,0,74981167,0,0,0,0,0,0,0,74981167,78,17

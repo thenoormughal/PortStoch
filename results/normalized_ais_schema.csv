@@ -1,0 +1,18 @@
+"column_name","column_type","null","key","default","extra"
+"mmsi","BIGINT","YES",NA,NA,NA
+"ts","TIMESTAMP WITH TIME ZONE","YES",NA,NA,NA
+"latitude","DOUBLE","YES",NA,NA,NA
+"longitude","DOUBLE","YES",NA,NA,NA
+"speed","DOUBLE","YES",NA,NA,NA
+"vessel_name","VARCHAR","YES",NA,NA,NA
+"vessel_type","INTEGER","YES",NA,NA,NA
+"vessel_category","VARCHAR","YES",NA,NA,NA
+"port","VARCHAR","YES",NA,NA,NA
+"vessel_length","DOUBLE","YES",NA,NA,NA
+"vessel_width","DOUBLE","YES",NA,NA,NA
+"vessel_draft","DOUBLE","YES",NA,NA,NA
+"cargo","DOUBLE","YES",NA,NA,NA
+"mode","VARCHAR","YES",NA,NA,NA
+"source_year","INTEGER","YES",NA,NA,NA
+"source_month","VARCHAR","YES",NA,NA,NA
+"source_era","VARCHAR","YES",NA,NA,NA
