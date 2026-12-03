@@ -1,0 +1,5 @@
+"source_era","vessel_category","observations","unique_vessels"
+"CSV","Cargo",98866847,12368
+"CSV","Tanker",39815441,6314
+"FGDB","Cargo",51835478,10815
+"FGDB","Tanker",23145689,5466
