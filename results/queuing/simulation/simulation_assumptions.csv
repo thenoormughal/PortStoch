@@ -1,0 +1,12 @@
+Parameter,Value
+Arrival process,Poisson
+Service distribution,Exponential
+Queue discipline,FIFO
+Queue capacity,Unlimited
+Replications,30
+Warmup days,90
+Measurement days,180
+Time unit,Hours
+Capacity interpretation,Hypothetical effective servers
+Arrival rate interpretation,Observed berth-entry rate proxy
+Study ports,LA_Long_Beach and Seattle

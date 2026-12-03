@@ -1,0 +1,3 @@
+port,TotalReplications,NonNegativeWaiting,ValidUtilization,ValidQueueLength,ValidProbability,AllScenariosStable,AllTestsPassed
+LA_Long_Beach,120,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+Seattle,120,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
