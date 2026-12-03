@@ -1,0 +1,15 @@
+Indicator,Value
+Historical monthly records,1016
+Ports studied,5
+HMM test observations,180
+GP test observations,180
+GP interval coverage percent,97.7777777777778
+GP ports beating persistence by RMSE,4
+HMM ports beating persistence by RMSE,3
+Simulation replications,240
+Theory inside simulation CI scenarios,8
+Optimization scenarios,6
+Integrated forecast records,60
+Queue-enabled ports,2
+Automated tests,46
+Automated test pass rate percent,100
